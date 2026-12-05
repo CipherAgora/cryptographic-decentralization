@@ -1,6 +1,6 @@
 # Beyond Bitcoin: Cryptography Must Also Be Decentralized
 
-**CipherAgora · v0.1 · Independent research initiative**
+**CipherAgora · v0.2 · Independent research initiative**
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
@@ -46,6 +46,8 @@ Bitcoin may evolve, or it may be surpassed. Technology can advance and currencie
 - Open monetary competition, dispersed knowledge, independent verification and legitimate asset ownership.
 
 Markets facilitate discovery. Mathematics provides verification. Decentralized consensus determines adoption.
+
+**Cross-chain engineering evidence (December 2026).** Bitcoin Cash provides a useful independent example: an experimental SPHINCS+ script spend under existing rules, a proposed generic native signature registry, and a proposed commitment-based legacy migration mechanism. These are distinct stages, not evidence that BCH is already fully quantum-resistant. [BCH case study](docs/bch-case-study.md).
 
 ## 4. Related research
 
